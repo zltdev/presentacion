@@ -9,7 +9,7 @@
    "id": 1,
    "key": "PJW-001",
    "title": "Deploy y hosting de la presentación en el VPS",
-   "status": "pending",
+   "status": "skipped",
    "epic": "hosting",
    "priority": "p1",
    "horizon": "next",
@@ -22,7 +22,7 @@
    "require_tests_to_close": false,
    "acceptance": [],
    "description": "Mover el hosting de proyectos.somoszlt.com (hoy GitHub Pages, repo público y sin auth) al VPS propio, para poder proteger /v2/ con login real y dejar de exponer el código. A especificar.",
-   "notes": "Claude no tiene acceso al VPS: la spec define qué hace Claudio y qué queda automatizado.",
+   "notes": "22/12 El Diego: duplicada por PJW-003 (infra en VPS Hostinger: compose, DNS, TLS, deploy; PRs #6 y #7 mergeados 09/10/2026). El lanzamiento del dominio sigue en PJW-015.",
    "block_type": null,
    "block_note": null
   },
