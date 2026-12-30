@@ -185,11 +185,11 @@
   {
    "key": "PJW-009",
    "title": "Admin: editor de textos globales",
-   "status": "in_review",
+   "status": "pending",
    "delivered_in_session": "8f350eea-1f5a-400b-a707-b989c9ee5b89",
    "branch": "PJW-008-admin",
    "worktree": "C:/Users/ClaudioIA/orca/workspaces/zlt-presentacion/webapp",
-   "horizon": "next",
+   "horizon": "later",
    "priority": "p1",
    "target_date": "2026-10-28",
    "description": "Pantalla para que el editor (Conra) y el admin corrijan textos por elemento e idioma. Guarda el override con el hash del texto original; nunca modifica index.html. Permite volver al original.",
