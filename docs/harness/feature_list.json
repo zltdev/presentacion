@@ -288,7 +288,7 @@
    "key": "PJW-014",
    "title": "Envío del PDF por mail y registro de correos",
    "status": "pending",
-   "horizon": "next",
+   "horizon": "later",
    "priority": "p0",
    "target_date": "2026-11-04",
    "description": "Modal en la vista de presentador: cargar 1+ correos, enviar. Sale por Graph desde la casilla del CEO; hasta ~20 MB va adjunto, si no, link de descarga firmado que vence a los 30 días. Guarda contacts y sends en Postgres; lista de envíos en /admin.",
