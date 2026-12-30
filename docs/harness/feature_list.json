@@ -208,7 +208,7 @@
    "key": "PJW-010",
    "title": "Vista de presentador",
    "status": "pending",
-   "horizon": "next",
+   "horizon": "later",
    "priority": "p0",
    "target_date": "2026-10-28",
    "description": "En /: lista de presentaciones, abrir una a pantalla completa, botón discreto 'Enviar PDF' que abre el modal del envío por mail.",
